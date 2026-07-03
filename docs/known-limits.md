@@ -1,6 +1,6 @@
 # Known Limits
 
-Compound AI Operating Standards v3.0.7
+Compound AI Operating Standards v3.0.10
 
 This document states honestly what the kit enforces mechanically, what remains
 advisory, and what the human always controls. A Thoughtworks-grade reader will

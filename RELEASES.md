@@ -34,6 +34,10 @@ Loop governance hardened into mechanical contracts; distribution repos re-synced
 - **STANDARD.md version history restored.** A blanket version substitution at v3.0.9
   rewrote the v3.0.7 roster-accuracy history entry as "v3.0.9"; real entries for v3.0.8
   and v3.0.9 are now present and the v3.0.7 entry is v3.0.7 again.
+- **Per-file kit version headers re-synced.** The "Compound AI Operating Standards
+  vX.Y.Z" header carried by every skill, reference doc, adoption doc, license, and
+  shell had gone stale (v3.0.7, some v3.0.4) because release bumps only touched root
+  files; all 42 stamped files now move with the release.
 
 ## v3.0.9 (2026-07-02)
 

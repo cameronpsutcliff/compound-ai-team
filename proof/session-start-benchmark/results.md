@@ -14,9 +14,9 @@ counts are character estimates.
 
 | Set | Files | Bytes | Est. tokens |
 |---|---:|---:|---:|
-| Naive full reference (resident) | 152 | 862226 | 215556 |
-| Realistic single-tier (no router) | 16 | 201954 | 50488 |
-| Kit session-start (tier-0) | 2 | 5346 | 1336 |
+| Naive full reference (resident) | 152 | 862252 | 215563 |
+| Realistic single-tier (no router) | 16 | 201955 | 50488 |
+| Kit session-start (tier-0) | 2 | 5347 | 1336 |
 
 ## Ratios
 

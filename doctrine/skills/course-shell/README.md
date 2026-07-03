@@ -1,6 +1,6 @@
 # Course Shell
 
-Part of the Compound AI Operating Standards v3.0.7 kit.
+Part of the Compound AI Operating Standards v3.0.10 kit.
 
 ## What this produces
 
