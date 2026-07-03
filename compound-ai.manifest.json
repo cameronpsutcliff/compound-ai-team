@@ -7,12 +7,12 @@
   ],
   "canonical_url": "https://cameronsutcliff.com/compound-ai",
   "source_repo": "https://github.com/cameronpsutcliff/compound-ai",
-  "version": "3.0.9",
-  "release_date": "2026-07-02",
+  "version": "3.0.10",
+  "release_date": "2026-07-03",
   "license_docs": "CC-BY-4.0",
   "license_code": "Apache-2.0",
-  "generated_at": "2026-07-02T16:55:09.627932+00:00",
-  "aggregate_sha256": "4b7817c235fc43cc479c5013e8e91a20859d0de3266ac9e2faec1a0f2179cb35",
+  "generated_at": "2026-07-03T06:07:11.650483+00:00",
+  "aggregate_sha256": "5f6d45cb259f6fd73af6dc5c03b4c73b3a51301198e40ddc9c0805c289425c3f",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
@@ -41,13 +41,13 @@
     },
     {
       "path": "AGENT.md",
-      "bytes": 3769,
-      "sha256": "4b76a73591588902fa8ab93abc99704474f8eaf3d5db75712aff35538f1aec77"
+      "bytes": 3770,
+      "sha256": "e61338fede4f8c2d03278d9218d2c042db74250164486f598de4cc8213978051"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 922,
-      "sha256": "980b30ac70f2c279072ea34f03af358157d774521af670c8ee5653210b3a2ee7"
+      "bytes": 923,
+      "sha256": "4d116d10e7c095fc763f3646b7342e84ddc6703a74e0d8e5469d42a23f176cd7"
     },
     {
       "path": "CLAUDE.md",
@@ -66,8 +66,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 7469,
-      "sha256": "7efa4cbcd49327d79efa3e2f07e84e021c43c3aa36d60eebbd4091b73b61914a"
+      "bytes": 7473,
+      "sha256": "f33e174a32d14a349ac77c64f7284f50f4b494933dca3b0a4b570922a1a034e1"
     },
     {
       "path": "LICENSE",
@@ -86,18 +86,18 @@
     },
     {
       "path": "NOTICE.md",
-      "bytes": 1055,
-      "sha256": "207b5e690eeafeaa25ec8ebadfc56fa7f630ad5961049a9cbff1065761dc2396"
+      "bytes": 1056,
+      "sha256": "ca473e8e05eaa7c6155a25458fc3fb0e0fe8136619aafbee66e29f34e7ad8657"
     },
     {
       "path": "README.md",
-      "bytes": 8916,
-      "sha256": "febf7145cf4c3b6f5245ad35fe0cc595c8e6fa5de4567ac9f2a9d8e83adaabd7"
+      "bytes": 8917,
+      "sha256": "01b364795dc72827ce7d2dab8861c88876180f462dc095df96bde64a04c375f2"
     },
     {
       "path": "RELEASES.md",
-      "bytes": 19436,
-      "sha256": "a1d7e1ea591431db05d862d41d565c9dc98233dc66a824a0d15df4a191ef877a"
+      "bytes": 22294,
+      "sha256": "7547664eb820cdd17335153a2b63b11c409bf344acde05a60ec110bd59dff83d"
     },
     {
       "path": "SECURITY.md",
@@ -106,8 +106,8 @@
     },
     {
       "path": "STANDARD.md",
-      "bytes": 11239,
-      "sha256": "72cd4dc8adab466716d26b65a5506c89c2d62ee7cf383ffcad5196a662eb96b3"
+      "bytes": 12213,
+      "sha256": "108c3bbfca510e05b945606ba4a7b9c4dd5f06dd88cd745e49c3624ae2955eaa"
     },
     {
       "path": "_citations.md",
@@ -116,13 +116,13 @@
     },
     {
       "path": "_map.md",
-      "bytes": 2659,
-      "sha256": "4cca7196c7d2456825e6320fdcfb49806fa1fcf9b083ba76765e9b848f3495de"
+      "bytes": 2660,
+      "sha256": "f544458a244fadd320f86436f0ac831122e05a46d10e768911ff46af089279e6"
     },
     {
       "path": "_skills-index.md",
-      "bytes": 9186,
-      "sha256": "1953bc9f8d7c04408cf040bb17380c2bb676d690dea72f0908d47bf65fd76e4f"
+      "bytes": 9187,
+      "sha256": "ab07df1598479d384bf57f3ce430b3b97ac142d31ba40b090baa87734cb051b5"
     },
     {
       "path": "_tiers.md",
@@ -181,13 +181,13 @@
     },
     {
       "path": "codemeta.json",
-      "bytes": 1104,
-      "sha256": "8eae6963b7126a5be453f0721cb7c71211d231d873896711f4c55e12dc34da9d"
+      "bytes": 1105,
+      "sha256": "c7ca00a218808d564bcdd9f0f6c3bd118b89f737446c37203c3965fe3cc3d18d"
     },
     {
       "path": "derive/always-skip.txt",
-      "bytes": 1317,
-      "sha256": "aeb8f1339f8cbb502a6e7ce85da3aa5e59ed3fdd28aef5050226b4a03f2026b9"
+      "bytes": 1299,
+      "sha256": "e6f4da60768c4b0e9603b8e76d61f1b6db8b025651ffe3365eb9722dc439872e"
     },
     {
       "path": "derive/derive.sh",
@@ -196,8 +196,8 @@
     },
     {
       "path": "derive/exclude.txt",
-      "bytes": 1864,
-      "sha256": "14043e37246af8660a4facf6389ee82179fef4b4909df8a7ffeb4c29a12ac268"
+      "bytes": 1838,
+      "sha256": "6e754018fb55f038f07427941470ba0e6d98ccb0b8075466dbec423b39bfd0c2"
     },
     {
       "path": "derive/include.txt",
@@ -241,8 +241,8 @@
     },
     {
       "path": "docs/loop-engineering.md",
-      "bytes": 9371,
-      "sha256": "eb4d2915763396ba9476c4bca1478c840981d9a8fa0e91736d45bd6727187122"
+      "bytes": 11107,
+      "sha256": "36f2cd46a7775574b139cea6ba09f77fcd3fb63fda78f73dc21ab1fd515da961"
     },
     {
       "path": "docs/mechanics-over-prose.md",
@@ -278,6 +278,11 @@
       "path": "doctrine/contracts/token-budget.md",
       "bytes": 1822,
       "sha256": "7eab8184fb30f77b86ec84dabf0cde812ea42963e2e35648da1d0933ca3b58c4"
+    },
+    {
+      "path": "doctrine/conventions/agent-orchestration.md",
+      "bytes": 8884,
+      "sha256": "771b5b0e74729eb42a6150b07d0e6975ed3d9a3dc37bd55e903dddc0b0fda788"
     },
     {
       "path": "doctrine/conventions/provenance.md",
@@ -1066,8 +1071,8 @@
     },
     {
       "path": "enforcement/hooks/pre-commit/no-em-dashes.sh",
-      "bytes": 401,
-      "sha256": "4452ed5275fb5fc8807234e619f625ed52783def442822af8b3f090babbd3366"
+      "bytes": 892,
+      "sha256": "05cc0b856f7174dbfa3bf390ab9343d7b57b0b83936e3183ea5d354d927f746b"
     },
     {
       "path": "enforcement/tests/fixtures/adapter-contract/budget-closed.json",
@@ -1227,7 +1232,7 @@
     {
       "path": "proof/session-start-benchmark/results.md",
       "bytes": 2821,
-      "sha256": "9344c2943bad0679e36251ad0f59978ec0fca0029573c0994bdaa5f740548dac"
+      "sha256": "801b2791a3609751478d33a7176b01d6fdc146cd764c08ac2b8a9832cd48797e"
     },
     {
       "path": "reference-impl/README.md",

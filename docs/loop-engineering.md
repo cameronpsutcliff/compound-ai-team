@@ -134,6 +134,31 @@ The L1-L5 autonomy ladder is the permission system for loops: a loop's autonomy 
 reversibility and blast radius (delegation.md), and bounded loops with checkpoints are L3, goal-run
 loops with self-verification are L4. No loop on a local agent machine runs L5.
 
+## The spec is mechanically checked (the validator contract)
+
+A Loop Spec is no longer prose-only doctrine. A validator CLI checks every spec file
+against ten mandatory fields: Purpose (<=280 chars), Origin, Runtime + Trigger, Inputs,
+Outputs, Mutation Policy, Failure Policy, Registry Entry, Verification, Invariants.
+Labels are case/spacing-insensitive; extra doctrine fields (Owner, Goal/stop, No-progress,
+Budget ceiling, Autonomy ceiling...) are kept and ignored by the validator. `Invariants`
+must be a table row or a trailing labeled line, never a `##` heading. A recurring
+fleet-jobs audit matches every scheduled job to a spec by filename stem OR by the exact
+scheduler label / cron id in Registry Entry, so that field must be exact. The loop-spec
+template carries all ten fields; an earlier template missing six of them was the root
+cause of a 41-of-42-invalid spec debt.
+
+## Heartbeat instrumentation (the scheduler-tier verification layer)
+
+Scheduled jobs lie by omission: the scheduler (launchd, cron) only knows the last exit
+code, and a job that never fires leaves no evidence at all. The fix: failure-prone jobs
+run inside a heartbeat wrapper (`heartbeat run --label <label> --max-runtime <s>
+--expect-every <s> -- <original argv>`) that passes the child's exit code through
+untouched and writes ground truth per label: pid, beat mtime, real exit code, duration.
+A single scan job (every 30 minutes) alerts the operator channel on CRASHED, STALLED, or
+MISSED, the "never fired" case no other watcher catches. Known gap, stated in its spec:
+nonzero exits are recorded but not yet alerted. Adoption is job-by-job wrapping of the
+scheduler entry; the instrumented set lives in the scan job's own Loop Spec Registry Entry.
+
 ## Attribution
 
 Boris Cherny and Peter Steinberger framed the practice; Geoffrey Huntley's ralph loop proved the

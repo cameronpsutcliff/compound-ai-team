@@ -2,6 +2,39 @@
 
 Release notes for the Compound AI Operating Standards kit. Newest first.
 
+## v3.0.10 (2026-07-03)
+
+Loop governance hardened into mechanical contracts; distribution repos re-synced.
+
+### Added
+
+- **Loop Spec validator contract** (`docs/loop-engineering.md`). A Loop Spec is no longer
+  prose-only doctrine: a validator checks every spec against ten mandatory fields (Purpose,
+  Origin, Runtime + Trigger, Inputs, Outputs, Mutation Policy, Failure Policy, Registry
+  Entry, Verification, Invariants), with exact-match registry rules so a recurring
+  fleet-jobs audit can pair every scheduled job with its spec.
+- **Heartbeat instrumentation doctrine** (`docs/loop-engineering.md`). The scheduler-tier
+  verification layer: failure-prone jobs run inside a heartbeat wrapper that records ground
+  truth (pid, beat, real exit code, duration), and a periodic scan alerts on CRASHED,
+  STALLED, or MISSED, the "never fired" case no other watcher catches.
+- **Doctrine convention: agent orchestration and the subagent ladder**
+  (`doctrine/conventions/agent-orchestration.md`). Which primitive to reach for (direct
+  subagent, deterministic workflow, multi-model panel, delegation), instruction-tier
+  precedence, and the context-scoping rules for spawned workers.
+
+### Fixed
+
+- **Legacy mirror content-sync.** The `compound-ai-operating-standards` mirror carried
+  v3.0.7 content under v3.0.8 and v3.0.9 tags (only its tag and citation moved). All three
+  distribution repos now ship the same tree from the same derive, and release verification
+  fails on a content-stale mirror (README content-version check).
+- **Em-dash pre-commit hook now works on stock macOS bash.** The hook matched U+2014 with
+  an ANSI-C unicode escape that bash 3.2 does not support, so it silently matched nothing;
+  it now matches the raw UTF-8 bytes, locale-independent.
+- **STANDARD.md version history restored.** A blanket version substitution at v3.0.9
+  rewrote the v3.0.7 roster-accuracy history entry as "v3.0.9"; real entries for v3.0.8
+  and v3.0.9 are now present and the v3.0.7 entry is v3.0.7 again.
+
 ## v3.0.9 (2026-07-02)
 
 Fleet measurement doctrine: DORA for agent dispatch.
@@ -22,6 +55,24 @@ Fleet measurement doctrine: DORA for agent dispatch.
 
 - Consolidates the v3.0.8 additions (Chapter 34: The Enterprise Translation;
   mechanics-over-prose doctrine) into all distribution repos.
+
+## v3.0.8 (2026-07-02)
+
+New chapter plus enforcement-layer doctrine.
+
+### Added
+
+- **Part VIII, Chapter 34: The Enterprise Translation.** How the personal operating system maps
+  function-by-function into an organization-owned cloud account: the substitution table, the turn
+  chokepoint, fail-closed budgets, and what must be repriced honestly instead of translated.
+- **Doctrine: mechanics over prose** (`docs/mechanics-over-prose.md`). A rule is not shipped until it is a
+  gate, a guard, or a derived artifact; prose documents the rule, the mechanism enforces it. Includes the
+  graduation rule and the mention-vs-use corollary.
+
+### Fixed
+
+- Release verification now extracts built artifacts and scans them with a manifest-driven leak detector
+  before any release passes. The home-path detector allowlists the documented fixture convention.
 
 ## v3.0.7 (2026-06-19)
 

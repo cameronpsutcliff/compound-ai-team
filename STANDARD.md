@@ -1,7 +1,7 @@
 # Compound AI Operating Standards
 ## The Six-Layer Standard
 
-Version: v3.0.9
+Version: v3.0.10
 Authors: Cameron Sutcliff (cameronpsutcliff), Joshua Sutcliff (joshuadsutcliff)
 
 ---
@@ -160,7 +160,19 @@ what is advisory rather than mechanically enforced.
 
 ## Version history
 
-- v3.0.9 (2026-06-19): roster-accuracy pass, no doctrine change. The four skills
+- v3.0.10 (2026-07-03): loop-governance contracts. The Loop Spec validator contract and
+  heartbeat instrumentation doctrine (docs/loop-engineering.md), the agent-orchestration
+  convention (doctrine/conventions/agent-orchestration.md), a content-sync of the legacy
+  mirror distribution repo, and a bash-3.2 fix for the em-dash pre-commit hook.
+- v3.0.9 (2026-07-02): fleet measurement. Part VIII Chapter 35 (Measuring the Fleet: DORA
+  for agent dispatch), the fleet-measurement doctrine note, and the derived-not-typed
+  doctrine note (published counts, versions, and metrics must be generated, loop-governed,
+  or explicitly static-by-design).
+- v3.0.8 (2026-07-02): enterprise translation. Part VIII Chapter 34 (The Enterprise
+  Translation) and the mechanics-over-prose doctrine note (a rule is not shipped until it
+  is a gate, a guard, or a derived artifact). Release verification now extracts built
+  artifacts and scans them with a manifest-driven leak detector.
+- v3.0.7 (2026-06-19): roster-accuracy pass, no doctrine change. The four skills
   retired in the v3.0.0 merge (context-loader and pattern-promoter folded into
   memory; provenance-check folded into release-captain's ship-gate provenance
   step; trigger-indexer demoted to the check-registry-coherence.sh CI invariant)

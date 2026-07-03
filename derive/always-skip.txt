@@ -25,8 +25,8 @@ docs/component-ledger.md
 
 # Private-deployment docs (a named private project, real scheduled-job labels,
 # an internal orchestration pipeline)
-docs/derived-not-typed.md
 docs/brief-standard.md
 
 # Maintainer-only local leak denylist (literal personal terms; gitignored)
 leak-denylist.local.txt
+secrets

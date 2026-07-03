@@ -1,6 +1,6 @@
 # Map
 
-Navigation map for Compound AI Operating Standards v3.0.9. Tier model lives in `_tiers.md`.
+Navigation map for Compound AI Operating Standards v3.0.10. Tier model lives in `_tiers.md`.
 
 ## Root files
 

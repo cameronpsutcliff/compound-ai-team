@@ -16,7 +16,6 @@
 # Canonical working docs
 docs/FINAL-REVIEW.md
 docs/HG-2-DEBATE.md
-docs/derived-not-typed.md
 docs/brief-standard.md
 docs/WEBSITE-COPY.md
 docs/PUBLICATION-CHECKLIST.md
