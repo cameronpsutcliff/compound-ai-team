@@ -1,6 +1,6 @@
 version: 1
-kit_version: 3.0.7
-updated: 2026-06-19
+kit_version: 3.0.10
+updated: 2026-07-03
 notes: >
   trigger-indexer demoted to CI (check-registry-coherence.sh); its entries removed.
   provenance-check merged into release-captain reference; its triggers absorbed by release-captain.

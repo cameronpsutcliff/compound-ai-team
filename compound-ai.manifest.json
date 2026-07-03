@@ -11,8 +11,8 @@
   "release_date": "2026-07-03",
   "license_docs": "CC-BY-4.0",
   "license_code": "Apache-2.0",
-  "generated_at": "2026-07-03T06:21:23.911343+00:00",
-  "aggregate_sha256": "0a2ad19c4b1ddd60718ed99fa33ff4e10ebad1ede20333662ffd69eae2d96852",
+  "generated_at": "2026-07-03T06:28:20.368466+00:00",
+  "aggregate_sha256": "dd8cbf90420463314856272da8fbd8e5699f4b359ae6355bd6d5fd839849df9c",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
@@ -316,8 +316,8 @@
     },
     {
       "path": "doctrine/conventions/trigger-registry.yaml",
-      "bytes": 9907,
-      "sha256": "20042ce4f7e8f40ffd7c00abaa308306dbbf22e91a0bab3dded1d5177bf0e864"
+      "bytes": 9908,
+      "sha256": "e16d3bdd7e7429bdedfff8abd1c3b8aa22783daa07e97aa884cbafcc535a5480"
     },
     {
       "path": "doctrine/conventions/universal-skill-routing.md",
@@ -876,8 +876,8 @@
     },
     {
       "path": "doctrine/skills/trigger-indexer/reference/registry-schema.md",
-      "bytes": 1297,
-      "sha256": "cc77ab730ff1c4f870ac887226d8c8905409368d0a19c737072724e653dc570e"
+      "bytes": 1298,
+      "sha256": "ce6c236e260af0145f9adbaf57ab2a72214c6398214c71f834914ac69a2acaf5"
     },
     {
       "path": "doctrine/skills/ultra-think/SKILL.md",
@@ -1232,7 +1232,7 @@
     {
       "path": "proof/session-start-benchmark/results.md",
       "bytes": 2821,
-      "sha256": "f93bdf3f643c618838c6e597344a7e058d5cf26217e1b5fb409ed499114224d8"
+      "sha256": "71e3b927a3bca2760c05dcef21908448b49f6fa322c73fcbf64bce719b54c833"
     },
     {
       "path": "reference-impl/README.md",
