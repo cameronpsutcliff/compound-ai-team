@@ -32,7 +32,7 @@ installed and the hooks are wired):
 - Agent/Workflow tool calls at or above the cost-cap proxy block threshold
   (default 90%): hard-blocked by `usage-guard.sh` Policy 2.
 
-**Other runtimes (codex, cursor, generic) are advisory, not hard-block.** The
+**Other runtimes (codex, cursor, antigravity, generic) are advisory, not hard-block.** The
 runtime hard blocks above are real only on Claude Code, which exposes
 `PreToolUse` and `UserPromptSubmit` hooks. On every other runtime the same
 discipline is carried by a prompt prelude plus an optional dispatch wrapper: the

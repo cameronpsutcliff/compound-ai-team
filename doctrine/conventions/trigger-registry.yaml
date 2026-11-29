@@ -157,25 +157,25 @@ entries:
     triggers: ["loop engineering", "build a loop", "recurring agent job", "scheduled agent", "automation that prompts", "loop spec", "goal loop governance"]
   - skill: trigger-indexer
     tier: 1
-    pointer: doctrine/skills/trigger-indexer/SKILL.md
+    pointer: doctrine/retired-skills/trigger-indexer/SKILL.md
     mode: retired
     triggers: []
-    notes: "Demoted to CI in v3.0.0. Registry maintenance: doctrine/skills/request-router/reference/registry-maintenance.md. Schema: doctrine/skills/trigger-indexer/reference/registry-schema.md."
+    notes: "Demoted to CI in v3.0.0. Registry maintenance: doctrine/skills/request-router/reference/registry-maintenance.md. Schema: doctrine/retired-skills/trigger-indexer/reference/registry-schema.md."
   - skill: provenance-check
     tier: 1
-    pointer: doctrine/skills/provenance-check/SKILL.md
+    pointer: doctrine/retired-skills/provenance-check/SKILL.md
     mode: retired
     triggers: []
     notes: "Merged into release-captain in v3.0.0. Procedure: doctrine/skills/release-captain/reference/provenance-verification.md. Triggers now route to release-captain."
   - skill: context-loader
     tier: 1
-    pointer: doctrine/skills/context-loader/SKILL.md
+    pointer: doctrine/retired-skills/context-loader/SKILL.md
     mode: retired
     triggers: []
     notes: "Folded into memory (resume mode) in the skill-merge. Procedure: doctrine/skills/memory/reference/resume.md. Triggers now route to memory."
   - skill: pattern-promoter
     tier: 1
-    pointer: doctrine/skills/pattern-promoter/SKILL.md
+    pointer: doctrine/retired-skills/pattern-promoter/SKILL.md
     mode: retired
     triggers: []
     notes: "Folded into memory (preserve mode, ACE promotion format) in the skill-merge. Procedure: doctrine/skills/memory/reference/preserve.md. Triggers now route to memory."

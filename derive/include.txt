@@ -18,9 +18,7 @@ CITATION.cff
 CLAUDE.md
 HANDOFF.md
 LICENSE
-LICENSE.md
 NOTICE
-NOTICE.md
 README.md
 EXECUTIVE.md
 RELEASES.md
@@ -33,10 +31,7 @@ _tiers.md
 # Adoption entry points
 adoption/**
 
-# Attribution and leak rule data (shippable; gate reads these)
-attribution-allowlist.txt
-forbidden-terms.txt
-leak-denylist.txt
+# CI rule data lives under .github/ci/ (covered by .github/** above)
 codemeta.json
 enforcement-rules.yaml
 

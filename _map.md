@@ -24,7 +24,9 @@ Navigation map for Compound AI Operating Standards v3.0.10. Tier model lives in 
 | Path | Purpose |
 |---|---|
 | `doctrine/tiers/` | tier0/tier1 context, checklists, tier AGENT files |
-| `doctrine/skills/` | All skills (tier 1 infrastructure, tier 2 capabilities, tier 3 shells) |
+| `doctrine/skills/` | 26 active portable skills (tier 1 infrastructure, tier 2 capabilities) |
+| `doctrine/shells/` | 4 deliverable HTML shells (tier 3: slide, scroll, mission-control, course) |
+| `doctrine/retired-skills/` | 4 retired v3.0.0 redirect stubs |
 | `doctrine/contracts/` | goal-contract, loop-spec, and related templates |
 | `doctrine/conventions/` | style-guide, token-efficiency, skill-author-guide, trigger-registry, session-log-format, quick-recap |
 
@@ -41,7 +43,17 @@ Navigation map for Compound AI Operating Standards v3.0.10. Tier model lives in 
 | `runtime/claude-code/` | Full Claude Code hook enforcement |
 | `runtime/codex/` | Codex adapter (CB-3) |
 | `runtime/cursor/` | Cursor adapter (CB-3) |
+| `runtime/antigravity/` | Antigravity IDE and `agy` CLI adapter (CB-3) |
 | `runtime/generic/` | Graceful-degradation adapter (CB-3) |
+
+## Team Edition org layer
+
+| Path | Purpose |
+|---|---|
+| `team/team-router/` | 27th skill (`team-router`), intake distillation and ledger routing |
+| `team/command-center/` | Task state dashboard generator (`refresh.py`) |
+| `team/install/` | Interactive Team Edition installer (`install.py`) |
+| `team/capability-profile.md` | Portability seam for local capabilities |
 
 ## Layer 4: Enforcement
 

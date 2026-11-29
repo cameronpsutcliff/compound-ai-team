@@ -39,14 +39,17 @@ denylist_rel="$(yaml_value 'denylist_file')"
 allowlist_rel="$(yaml_value 'allowlist_file')"
 
 denylist_candidates="
+$STANDARDS_DIR/.github/ci/forbidden-terms.txt
 $STANDARDS_DIR/forbidden-terms.txt
 $REPO_ROOT/operating-standards/forbidden-terms.txt
 $REPO_ROOT/$denylist_rel
 $STANDARDS_DIR/${denylist_rel#operating-standards/}
+$STANDARDS_DIR/.github/ci/leak-denylist.txt
 $STANDARDS_DIR/leak-denylist.txt
 "
 
 allowlist_candidates="
+$STANDARDS_DIR/.github/ci/attribution-allowlist.txt
 $STANDARDS_DIR/attribution-allowlist.txt
 $REPO_ROOT/$allowlist_rel
 $STANDARDS_DIR/${allowlist_rel#operating-standards/}
@@ -234,7 +237,7 @@ done < "$tmp_ext"
 while IFS= read -r file; do
   rel="${file#$STANDARDS_DIR/}"
   case "$rel" in
-    .git/*|_reference/*|enforcement/tests/fixtures/leak-sample.md|forbidden-terms.txt|leak-denylist.txt|leak-denylist.local.txt|attribution-allowlist.txt|enforcement/bin/check-*.sh)
+    .git/*|_reference/*|enforcement/tests/fixtures/leak-sample.md|.github/ci/forbidden-terms.txt|.github/ci/leak-denylist.txt|.github/ci/attribution-allowlist.txt|forbidden-terms.txt|leak-denylist.txt|leak-denylist.local.txt|attribution-allowlist.txt|enforcement/bin/check-*.sh)
       continue
       ;;
   esac

@@ -15,7 +15,6 @@ MANIFEST_PATH = ROOT / "compound-ai.manifest.json"
 VERIFY_INTEGRITY = ROOT / "reference-impl" / "scripts" / "verify-integrity.py"
 PROVENANCE_FILES = [
     ROOT / "NOTICE",
-    ROOT / "NOTICE.md",
     ROOT / "CITATION.cff",
 ]
 

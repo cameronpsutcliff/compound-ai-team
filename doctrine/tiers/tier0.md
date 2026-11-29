@@ -12,7 +12,7 @@ Always load this for non-trivial work.
 
 ---
 
-## Capabilities available in this kit (28 skills)
+## Capabilities available in this kit (27 active skills)
 
 Load `_skills-index.md` for the full registry with triggers and pointers.
 Load `doctrine/conventions/trigger-registry.yaml` when trigger behavior matters.

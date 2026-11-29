@@ -41,7 +41,8 @@ fi
 
 # Tier-1 infrastructure skills may appear in tier0 paths. Tier-2 skills and
 # Tier-3 shells must not be referenced by path from always-load context.
-TIER23_PATTERN='parallel-lens-synthesis|consequence-simulation|cross-domain-translation|convergence-detection|detached-judgment|simulation-to-action-bridge|nod-protocol|ultra-think|pressure-test|code-audit|autoresearch|skill-creator|viz|stakeholder-mapping|loop-engineering|slide-shell|scroll-shell|mission-control|course-shell'
+TIER2_PATTERN='parallel-lens-synthesis|consequence-simulation|cross-domain-translation|convergence-detection|detached-judgment|simulation-to-action-bridge|nod-protocol|ultra-think|pressure-test|code-audit|autoresearch|skill-creator|viz|stakeholder-mapping|loop-engineering'
+TIER3_PATTERN='slide-shell|scroll-shell|mission-control|course-shell'
 
 failures=0
 while IFS=: read -r line_no line_text; do
@@ -49,7 +50,7 @@ while IFS=: read -r line_no line_text; do
   printf 'FAIL tier-discipline: %s:%s references forbidden path: %s\n' "$from_path" "$line_no" "$line_text" >&2
   failures=$((failures + 1))
 done <<EOF
-$(grep -nE "tier-2-capabilities/|doctrine/skills/(${TIER23_PATTERN})/" "$target" || true)
+$(grep -nE "tier-2-capabilities/|doctrine/skills/(${TIER2_PATTERN}|${TIER3_PATTERN})/|doctrine/shells/(${TIER3_PATTERN})/" "$target" || true)
 EOF
 
 if [ "$failures" -gt 0 ]; then

@@ -5,7 +5,7 @@ Registry maintenance procedure:
 `doctrine/skills/request-router/reference/registry-maintenance.md`
 
 Registry schema reference:
-`doctrine/skills/trigger-indexer/reference/registry-schema.md`
+`doctrine/retired-skills/trigger-indexer/reference/registry-schema.md`
 
 Registry drift is a repo invariant enforced by `enforcement/bin/check-registry-coherence.sh`.
 All trigger-indexer trigger phrases removed from the registry.
