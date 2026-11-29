@@ -52,7 +52,7 @@ If the directory contains the user's existing code, README, package files, agent
 - The Tier 2 capability skills you have access to (cognitive modes, analytical, domain, and orchestration)
 - The router uses `trigger-registry.yaml` as the canonical trigger surface.
 - `goal-runner` is active for verifiable multi-step work; Claude `/goal` is optional.
-- The 4 Tier 3 shells available (slide, scroll, mission-control, course)
+- The 4 Tier 3 shells available under `doctrine/shells/` (slide, scroll, mission-control, course)
 - Which shell you'd recommend for the project at hand (if I've told you the project type. If not, ask.)
 
 **Operating rules:**
@@ -129,6 +129,7 @@ This handoff has been validated against:
 - **Claude API** (custom integrations): reads `AGENT.md` natively
 - **Codex CLI**: reads `AGENT.md` natively (Codex's standard convention)
 - **Cursor**: reads `AGENT.md` via its rules file mechanism
+- **Antigravity**: reads `AGENTS.md` and `.agents/rules/` (see `runtime/antigravity/`)
 - **Aider**: reads `CONVENTIONS.md` natively; symlink `AGENT.md` to `CONVENTIONS.md` for Aider projects
 
 If your agent reads a different file convention (e.g. `INSTRUCTIONS.md`, `.cursorrules`), create that as a symlink or 3-line pointer to `AGENT.md` and you're done.

@@ -24,7 +24,8 @@ If you read one diagram, read this one:
    +---------------------------+---------------------------+
    | MECHANISM (per-runtime and maintainer tooling)        |
    |   Layer 3  runtime/        claude-code | codex |      |
-   |                            cursor | generic           |
+   |                            cursor | antigravity |      |
+   |                            generic                   |
    |   Layer 4  enforcement/    CI gates + self-test       |
    |   Layer 5  proof/          session benchmark + proof  |
    |   Layer 6  reference-impl/ + adoption/                |
@@ -148,6 +149,7 @@ runtime that passes the tests is a first-class citizen.
 | **claude-code** | `PreToolUse` and `UserPromptSubmit` hooks, plus agents and commands | Full hard block |
 | **codex** | `AGENTS.md` directives plus a dispatch wrapper around the capability checks | Honor plus wrapper checks |
 | **cursor** | rules file plus a dispatch wrapper | Honor plus wrapper checks |
+| **antigravity** | `AGENTS.md`, `.agents/rules/` directives, plus a headless `agy` dispatch wrapper | Honor plus wrapper checks |
 | **generic** | a prompt prelude that injects the discipline, plus an optional shell wrapper | Honor (graceful degradation) |
 
 ### Hard enforcement versus honoring the contract

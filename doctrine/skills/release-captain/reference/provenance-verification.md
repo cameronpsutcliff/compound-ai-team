@@ -58,7 +58,7 @@ Only `VERIFIED` or `LOCAL-ONLY` unblocks Step 3 of the ship gate.
 - `compound-ai.sha256` -- SHA256 checksums for public-facing assets
 - `reference-impl/scripts/verify-integrity.py` -- offline check
 - `reference-impl/scripts/verify-origin.py` -- online check
-- `NOTICE.md` -- attribution and license summary
+- `NOTICE` -- attribution and license summary
 - `CITATION.cff` -- machine-readable citation record
 
 ## Normal use

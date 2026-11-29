@@ -26,14 +26,14 @@ change. Do not defer; a merged skill change with a stale registry will fail
 
 1. Open `doctrine/conventions/trigger-registry.yaml`.
 2. Add, edit, or remove the relevant entry. Schema and field definitions:
-   `doctrine/skills/trigger-indexer/reference/registry-schema.md`.
+   `doctrine/retired-skills/trigger-indexer/reference/registry-schema.md`.
 3. Set `updated:` to today's date and increment `kit_version` if this is a
    release commit.
 4. Verify locally before committing:
 
 ```
 # Count SKILL.md files (active skills, excluding demoted/reference-only)
-find . -name SKILL.md | grep -v reference-impl | grep -v course-shell | wc -l
+find . -name SKILL.md -not -path './reference-impl/*' -not -path './doctrine/retired-skills/*' | wc -l
 
 # Count registry entries
 grep -c '^\s*- skill:' doctrine/conventions/trigger-registry.yaml
@@ -99,5 +99,5 @@ Prior to v3.0.0 the registry was maintained by a standalone tier-1 skill
 registry drift is a repo invariant the build gate catches automatically, not a
 session-time skill invocation. The procedure above absorbs the trigger-indexer
 procedure. The registry schema reference at
-`doctrine/skills/trigger-indexer/reference/registry-schema.md`
+`doctrine/retired-skills/trigger-indexer/reference/registry-schema.md`
 remains as a field-level reference.

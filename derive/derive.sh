@@ -263,10 +263,10 @@ def load_terms(path: Path) -> list[str]:
     return terms
 
 
-allowlist = load_terms(canonical / "attribution-allowlist.txt")
-denylist = load_terms(canonical / "leak-denylist.txt")
+allowlist = load_terms(canonical / ".github/ci/attribution-allowlist.txt") or load_terms(canonical / "attribution-allowlist.txt")
+denylist = load_terms(canonical / ".github/ci/leak-denylist.txt") or load_terms(canonical / "leak-denylist.txt")
 if not denylist:
-    denylist = load_terms(canonical / "forbidden-terms.txt")
+    denylist = load_terms(canonical / ".github/ci/forbidden-terms.txt") or load_terms(canonical / "forbidden-terms.txt")
 # Defense-in-depth: merge the maintainer-only literal personal terms (gitignored,
 # never shipped) into the scrub denylist so any personal literal in the canonical
 # is dropped at derive time, not just caught by the gate. The shipped denylist
@@ -316,6 +316,9 @@ def line_is_leak(line: str) -> bool:
 
 
 RULE_DATA = {
+    ".github/ci/attribution-allowlist.txt",
+    ".github/ci/forbidden-terms.txt",
+    ".github/ci/leak-denylist.txt",
     "attribution-allowlist.txt",
     "forbidden-terms.txt",
     "leak-denylist.txt",
@@ -412,8 +415,8 @@ if index.is_file():
         count=1,
     )
     text = text.replace(
-        "27 active SKILL.md files + 4 retired redirect stubs\n(31 SKILL.md files total)",
-        "26 active SKILL.md files + 4 retired redirect stubs\n(30 SKILL.md files total)",
+        "27 active SKILL.md files (26 in\n`doctrine/skills/` + `team/team-router/SKILL.md`) plus 4 retired redirect stubs\narchived under `doctrine/retired-skills/` (31 SKILL.md files total)",
+        "26 active SKILL.md files in `doctrine/skills/` plus 4 retired redirect stubs\narchived under `doctrine/retired-skills/` (30 SKILL.md files total)",
     )
     index.write_text(text, encoding="utf-8")
 

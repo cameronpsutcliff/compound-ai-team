@@ -238,7 +238,6 @@ make_integrity_tree() {
   cp "$STANDARDS_DIR/reference-impl/scripts/verify-integrity.py" "$tree/reference-impl/scripts/verify-integrity.py"
   cp "$STANDARDS_DIR/reference-impl/scripts/verify-origin.py" "$tree/reference-impl/scripts/verify-origin.py"
   cp "$STANDARDS_DIR/NOTICE" "$tree/NOTICE"
-  cp "$STANDARDS_DIR/NOTICE.md" "$tree/NOTICE.md"
   cp "$STANDARDS_DIR/CITATION.cff" "$tree/CITATION.cff"
   cat > "$tree/compound-ai.manifest.json" <<'EOF'
 {
@@ -434,7 +433,7 @@ log "== Adapter contract conformance fixtures =="
 invalid_task="$TMP_ROOT/invalid-task.json"
 printf 'not-json\n' > "$invalid_task"
 
-for runtime_name in generic codex cursor; do
+for runtime_name in generic codex cursor antigravity; do
   dispatch="$STANDARDS_DIR/runtime/$runtime_name/dispatch.sh"
   run_json_assert "CT-AC-1 $runtime_name returns required fields" '"id" in data and "status" in data and "output" in data' "$dispatch" --input "$FIXTURES_DIR/adapter-contract/no-goal.json" --agent-cmd 'printf "4\n"'
   run_json_assert "CT-AC-2 $runtime_name closed budget halts" 'data.get("status")=="halted"' "$dispatch" --input "$FIXTURES_DIR/adapter-contract/budget-closed.json"

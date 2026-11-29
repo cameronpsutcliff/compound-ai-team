@@ -66,6 +66,7 @@ privileged; every runtime gets a real adapter.
 | `claude-code/` | `PreToolUse` + `UserPromptSubmit` hooks, agents, commands | Full hard block |
 | `codex/` | `AGENTS.md` directives + dispatch wrapper | Honor + wrapper checks |
 | `cursor/` | rules file + dispatch wrapper | Honor + wrapper checks |
+| `antigravity/` | `AGENTS.md`, `.agents/rules/` + headless `agy` dispatch wrapper | Honor + wrapper checks |
 | `generic/` | prompt prelude + optional shell wrapper | Honor (graceful degradation) |
 
 The Claude Code adapter is the richest because hooks let it hard-block: the

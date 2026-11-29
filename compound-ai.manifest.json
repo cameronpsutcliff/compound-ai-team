@@ -11,8 +11,8 @@
   "release_date": "2026-07-03",
   "license_docs": "CC-BY-4.0",
   "license_code": "Apache-2.0",
-  "generated_at": "2026-07-03T06:28:20.368466+00:00",
-  "aggregate_sha256": "dd8cbf90420463314856272da8fbd8e5699f4b359ae6355bd6d5fd839849df9c",
+  "generated_at": "2026-11-29T09:29:07.935423+00:00",
+  "aggregate_sha256": "d8b405de6cddd9ae5fe6320e85151e26be8b7bbd78bffc75fedc223037793a3b",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
@@ -28,6 +28,21 @@
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
       "bytes": 585,
       "sha256": "45f83b85a8b41729e623db4f7d7e1eaf894ba4dc783253c9fecb2422bf6d6e3f"
+    },
+    {
+      "path": ".github/ci/attribution-allowlist.txt",
+      "bytes": 1895,
+      "sha256": "9e7d0c4d917a7b4af628927bbef864ab43cf8f027227ef6bb9329acfbb75d993"
+    },
+    {
+      "path": ".github/ci/forbidden-terms.txt",
+      "bytes": 856,
+      "sha256": "62dca11b069f0471539fafc2704b5879036a9ac2b5f751ffbc4e544fd0d3c6cb"
+    },
+    {
+      "path": ".github/ci/leak-denylist.txt",
+      "bytes": 1238,
+      "sha256": "72ceaded93a669e136cf092e37b735dc368a5b24a4b766e01d93baf4e73e30fc"
     },
     {
       "path": ".github/workflows/enforce.yml",
@@ -66,8 +81,8 @@
     },
     {
       "path": "HANDOFF.md",
-      "bytes": 7473,
-      "sha256": "f33e174a32d14a349ac77c64f7284f50f4b494933dca3b0a4b570922a1a034e1"
+      "bytes": 7585,
+      "sha256": "ac920f2a20b9b58991a078a62509fabfcc3b215c468cf89bebdc70224d233c51"
     },
     {
       "path": "LICENSE",
@@ -75,24 +90,14 @@
       "sha256": "ef3018c0314ad96019a06bb7412c86a2163e78f745f33b90eb4f17c75b24b71a"
     },
     {
-      "path": "LICENSE.md",
-      "bytes": 1477,
-      "sha256": "9e0c8393837f8ad863e1dec4b55fdf841056d57f96e8887785f2e45c3a21f937"
-    },
-    {
       "path": "NOTICE",
       "bytes": 1056,
       "sha256": "ca473e8e05eaa7c6155a25458fc3fb0e0fe8136619aafbee66e29f34e7ad8657"
     },
     {
-      "path": "NOTICE.md",
-      "bytes": 1056,
-      "sha256": "ca473e8e05eaa7c6155a25458fc3fb0e0fe8136619aafbee66e29f34e7ad8657"
-    },
-    {
       "path": "README.md",
-      "bytes": 8917,
-      "sha256": "01b364795dc72827ce7d2dab8861c88876180f462dc095df96bde64a04c375f2"
+      "bytes": 11599,
+      "sha256": "f037ba01d2ced36cfe116bb0515f50e7b16a372de927271bf475cda67370f73b"
     },
     {
       "path": "RELEASES.md",
@@ -106,8 +111,8 @@
     },
     {
       "path": "STANDARD.md",
-      "bytes": 12213,
-      "sha256": "108c3bbfca510e05b945606ba4a7b9c4dd5f06dd88cd745e49c3624ae2955eaa"
+      "bytes": 12323,
+      "sha256": "40b176aa941e92906f3f13925447a554ddfc20eaacac6db1c1dbc51f56ec8807"
     },
     {
       "path": "_citations.md",
@@ -116,23 +121,23 @@
     },
     {
       "path": "_map.md",
-      "bytes": 2660,
-      "sha256": "f544458a244fadd320f86436f0ac831122e05a46d10e768911ff46af089279e6"
+      "bytes": 3271,
+      "sha256": "28b391a497be642e93c86e2f4be0234a6cb322cd3a918a3ed37a2ae33064b161"
     },
     {
       "path": "_skills-index.md",
-      "bytes": 9187,
-      "sha256": "ab07df1598479d384bf57f3ce430b3b97ac142d31ba40b090baa87734cb051b5"
+      "bytes": 9450,
+      "sha256": "5f402cc5404e58416f4781e141b58659740665554dc251d69918a0f41311f68c"
     },
     {
       "path": "_tiers.md",
-      "bytes": 2054,
-      "sha256": "cd29f4f2076917b6501b02532ecfc97f04da63b1597970e77c8f090d4c54de91"
+      "bytes": 2128,
+      "sha256": "1955ba98474a22277ff717294d48623e0817333ef31e39dc5d9399146ba83439"
     },
     {
       "path": "adoption/ADOPT.md",
-      "bytes": 10640,
-      "sha256": "2626f556057d99f0caf42a2285fef2fd5a9ae66bf8a3124e0d2e961ebd99ff11"
+      "bytes": 10641,
+      "sha256": "01813ef98afacb38a54e095842228c0f8d9ace1c7851db1bb33ad7abea4fc986"
     },
     {
       "path": "adoption/INSTALL.md",
@@ -143,11 +148,6 @@
       "path": "adoption/install.sh",
       "bytes": 7557,
       "sha256": "471818822983568a62115036cee0ca171d6708b695ac7da18889a1c97b84e4d5"
-    },
-    {
-      "path": "attribution-allowlist.txt",
-      "bytes": 1895,
-      "sha256": "9e7d0c4d917a7b4af628927bbef864ab43cf8f027227ef6bb9329acfbb75d993"
     },
     {
       "path": "capabilities/README.md",
@@ -191,8 +191,8 @@
     },
     {
       "path": "derive/derive.sh",
-      "bytes": 18776,
-      "sha256": "3754f48348d22f5a6e887fcfbf795f063509ada4a463f397d61d6425d0fe73e5"
+      "bytes": 19248,
+      "sha256": "cf4d11b1d75da0b07de0c13355e810fed1df52112b89eef43e2d84287f2b9caf"
     },
     {
       "path": "derive/exclude.txt",
@@ -201,18 +201,18 @@
     },
     {
       "path": "derive/include.txt",
-      "bytes": 1144,
-      "sha256": "81a9717f9493732294045e01fc327b2c242c20b8238f44e1ed3d75e5e9e94820"
+      "bytes": 1065,
+      "sha256": "91f8f56a41a8b04fe8539860dc0b3c0674c58c0cfc2da2ccf411f8ce2b0c76f6"
     },
     {
       "path": "derive/transform-rules.md",
-      "bytes": 4943,
-      "sha256": "f6cac647362bed0d08bc0263cc01e1bbb06cbec41e646875953362b8ec021916"
+      "bytes": 4998,
+      "sha256": "a663db2125a45e7fd576c2d49c553096915afc8609aa3e57213445c3408b9034"
     },
     {
       "path": "docs/ARCHITECTURE.md",
-      "bytes": 13194,
-      "sha256": "4bf05665b9a39357df7195a1e214692dc582bc1796c94af382a0979b01256a89"
+      "bytes": 13386,
+      "sha256": "4546c45fe6f7b19bef36b0d066b96e7c6d8f7c88fbde675d02b91894a4b571c3"
     },
     {
       "path": "docs/ENFORCEMENT-PROVENANCE.md",
@@ -223,6 +223,11 @@
       "path": "docs/FIELD-GUIDE.md",
       "bytes": 151081,
       "sha256": "79b6935e0e9e38c6e8856659fb5f43c8b48820e360677ffb997467d96768deb4"
+    },
+    {
+      "path": "docs/LICENSE.md",
+      "bytes": 1477,
+      "sha256": "9e0c8393837f8ad863e1dec4b55fdf841056d57f96e8887785f2e45c3a21f937"
     },
     {
       "path": "docs/derived-not-typed.md",
@@ -236,8 +241,8 @@
     },
     {
       "path": "docs/known-limits.md",
-      "bytes": 6499,
-      "sha256": "b30e28205c8ec707ebd5c6cc4fb0a70136f41292c3939d272e2634a8c7d17bfb"
+      "bytes": 6512,
+      "sha256": "ae531a5231d870a919f1429a04285fa2f4e3dd0e1fc3c2929cfc6822c721d8d9"
     },
     {
       "path": "docs/loop-engineering.md",
@@ -316,13 +321,78 @@
     },
     {
       "path": "doctrine/conventions/trigger-registry.yaml",
-      "bytes": 9908,
-      "sha256": "e16d3bdd7e7429bdedfff8abd1c3b8aa22783daa07e97aa884cbafcc535a5480"
+      "bytes": 9948,
+      "sha256": "d663e6e6d43e9820ad3ff8190567df2d40d5d19e420d80acd81a673ed6e590e2"
     },
     {
       "path": "doctrine/conventions/universal-skill-routing.md",
       "bytes": 2104,
       "sha256": "2aa1592798c517d8f696893da33ff17a90450fbadbd41c906b1abcf612ff89a1"
+    },
+    {
+      "path": "doctrine/retired-skills/context-loader/SKILL.md",
+      "bytes": 449,
+      "sha256": "34153508cac404f9dbfc2a516745b3fb9565ec491c44a6c177ec896c1be8d100"
+    },
+    {
+      "path": "doctrine/retired-skills/pattern-promoter/SKILL.md",
+      "bytes": 506,
+      "sha256": "34338212833d2e6a24eecfc2c025354a60c83bf7c2074d32cf1a1332eedf370c"
+    },
+    {
+      "path": "doctrine/retired-skills/provenance-check/SKILL.md",
+      "bytes": 356,
+      "sha256": "1fbf862615e93b2a85d5db08a50cb8ee52b59f6d10aa85444b24bb4ea6f707c3"
+    },
+    {
+      "path": "doctrine/retired-skills/trigger-indexer/SKILL.md",
+      "bytes": 451,
+      "sha256": "19de04e3c65d78bee36295c93628411d8e5ea7e08d9f618a176c7c0bf0249cb4"
+    },
+    {
+      "path": "doctrine/retired-skills/trigger-indexer/reference/registry-schema.md",
+      "bytes": 1298,
+      "sha256": "ce6c236e260af0145f9adbaf57ab2a72214c6398214c71f834914ac69a2acaf5"
+    },
+    {
+      "path": "doctrine/shells/course-shell/README.md",
+      "bytes": 3366,
+      "sha256": "ff613e2a1cc06148e917b3df79f4471e6ddeda46b4bcdec179ed674d527de69f"
+    },
+    {
+      "path": "doctrine/shells/course-shell/index.html",
+      "bytes": 32498,
+      "sha256": "76bbc650fa4e8c899c7546ee0eb976c8fde1bf2d839abd7d1c60239a18397c6d"
+    },
+    {
+      "path": "doctrine/shells/mission-control/README.md",
+      "bytes": 3748,
+      "sha256": "c45fb10d0ef135a1cd4e5f38fd72764a9e4cb22fcab1059f6392527229b257b8"
+    },
+    {
+      "path": "doctrine/shells/mission-control/index.html",
+      "bytes": 27407,
+      "sha256": "9a33cd617e0a02552aa511918305b8c3baed528169baca98708f74f234de4198"
+    },
+    {
+      "path": "doctrine/shells/scroll-shell/README.md",
+      "bytes": 3698,
+      "sha256": "18e8e07ce714b0dbe1277412f00feefacdd15660db3af60bbbef0a0f32339c2b"
+    },
+    {
+      "path": "doctrine/shells/scroll-shell/index.html",
+      "bytes": 30434,
+      "sha256": "744468b48bcff94a27eb6353ea3b9507dabecc8b27d329864dced73e02914d96"
+    },
+    {
+      "path": "doctrine/shells/slide-shell/README.md",
+      "bytes": 3302,
+      "sha256": "d054044862ccb32a214f49a99dc00678f623f35bcaa38f065af305acb96b46e6"
+    },
+    {
+      "path": "doctrine/shells/slide-shell/index.html",
+      "bytes": 34869,
+      "sha256": "e2ebf38a9cd7834ab915ddfcd11c3ec5bf347f0aeaebdeed2b3cc412b735baee"
     },
     {
       "path": "doctrine/skills/adoption-captain/SKILL.md",
@@ -525,11 +595,6 @@
       "sha256": "c3501aad18cd23f44fe566ec599d8ee32e4dbf97aae970351aacc176cb0886d1"
     },
     {
-      "path": "doctrine/skills/context-loader/SKILL.md",
-      "bytes": 449,
-      "sha256": "34153508cac404f9dbfc2a516745b3fb9565ec491c44a6c177ec896c1be8d100"
-    },
-    {
       "path": "doctrine/skills/convergence-detection/SKILL.md",
       "bytes": 2631,
       "sha256": "8ae298acfa33f103e0d0de513465aea9422c579129aa6e5d7f57fd14e1688699"
@@ -538,16 +603,6 @@
       "path": "doctrine/skills/convergence-detection/reference/protocol.md",
       "bytes": 9974,
       "sha256": "be4c7f4fccc531a5e40f30bc977938bd28f5ec04301943e47c2b85ecbdcba02b"
-    },
-    {
-      "path": "doctrine/skills/course-shell/README.md",
-      "bytes": 3366,
-      "sha256": "ff613e2a1cc06148e917b3df79f4471e6ddeda46b4bcdec179ed674d527de69f"
-    },
-    {
-      "path": "doctrine/skills/course-shell/index.html",
-      "bytes": 32498,
-      "sha256": "76bbc650fa4e8c899c7546ee0eb976c8fde1bf2d839abd7d1c60239a18397c6d"
     },
     {
       "path": "doctrine/skills/cross-domain-translation/SKILL.md",
@@ -675,16 +730,6 @@
       "sha256": "ced2692b82e5abc05bd942d1d4c5ef6768c3dc79db8106e04d2d1c53575739b4"
     },
     {
-      "path": "doctrine/skills/mission-control/README.md",
-      "bytes": 3748,
-      "sha256": "c45fb10d0ef135a1cd4e5f38fd72764a9e4cb22fcab1059f6392527229b257b8"
-    },
-    {
-      "path": "doctrine/skills/mission-control/index.html",
-      "bytes": 27407,
-      "sha256": "9a33cd617e0a02552aa511918305b8c3baed528169baca98708f74f234de4198"
-    },
-    {
       "path": "doctrine/skills/nod-protocol/SKILL.md",
       "bytes": 2977,
       "sha256": "29dfc2a2d4b5518948ed9a671ebad7834dbe01c6484e7d139f69769dae60d3c8"
@@ -720,11 +765,6 @@
       "sha256": "c136b35fddd4a165e099bc623824ebfa796936c5ac4c95dda9ab3165af2ad32f"
     },
     {
-      "path": "doctrine/skills/pattern-promoter/SKILL.md",
-      "bytes": 506,
-      "sha256": "34338212833d2e6a24eecfc2c025354a60c83bf7c2074d32cf1a1332eedf370c"
-    },
-    {
       "path": "doctrine/skills/pressure-test/SKILL.md",
       "bytes": 3188,
       "sha256": "f282ede04dbd1769518c91a32a09a2db66abe28694ad58ac8383f231b692a0a2"
@@ -743,11 +783,6 @@
       "path": "doctrine/skills/pressure-test/reference/scope-modes.md",
       "bytes": 4788,
       "sha256": "afe53fd45f9033fa78dd998b8611b24343b38fc3fc5b2edef090fb7d0ca49d04"
-    },
-    {
-      "path": "doctrine/skills/provenance-check/SKILL.md",
-      "bytes": 356,
-      "sha256": "1fbf862615e93b2a85d5db08a50cb8ee52b59f6d10aa85444b24bb4ea6f707c3"
     },
     {
       "path": "doctrine/skills/quality-gate/SKILL.md",
@@ -776,8 +811,8 @@
     },
     {
       "path": "doctrine/skills/release-captain/reference/provenance-verification.md",
-      "bytes": 2870,
-      "sha256": "e08693211fd414a5f8970063bae0363c5c9d2210198049ca23ff74a2f780d5d8"
+      "bytes": 2867,
+      "sha256": "18d9c954812d48731fbc32d151535a9b365076dc48e82af60969575ebae1f1d6"
     },
     {
       "path": "doctrine/skills/release-captain/reference/verification-protocol.md",
@@ -801,23 +836,13 @@
     },
     {
       "path": "doctrine/skills/request-router/reference/registry-maintenance.md",
-      "bytes": 4287,
-      "sha256": "d0e822c581752f734bf462aaad92e08d6c7198690c92ee3eaef2b4fe0b5ba8fc"
+      "bytes": 4328,
+      "sha256": "fb9e6d002b2f6d2f8b58dc39ca5d5c00f6c417d3e69bc575f6b1e8825eb0a5dd"
     },
     {
       "path": "doctrine/skills/request-router/reference/router-rationale.md",
       "bytes": 5919,
       "sha256": "367798fc5a23b5b7305fd4b52204a0d649c8134deba9e1b415d27d99e4b944e1"
-    },
-    {
-      "path": "doctrine/skills/scroll-shell/README.md",
-      "bytes": 3698,
-      "sha256": "18e8e07ce714b0dbe1277412f00feefacdd15660db3af60bbbef0a0f32339c2b"
-    },
-    {
-      "path": "doctrine/skills/scroll-shell/index.html",
-      "bytes": 30432,
-      "sha256": "2ca57ec926e9399e06a56d2ac26d1795c8345ed355ada5e6d8daa2bce60e26d2"
     },
     {
       "path": "doctrine/skills/simulation-to-action-bridge/SKILL.md",
@@ -845,16 +870,6 @@
       "sha256": "77e9182f18bd894d3f293928aa3536e3276a305cd2cb2f2b156d8fbb39fd168e"
     },
     {
-      "path": "doctrine/skills/slide-shell/README.md",
-      "bytes": 3302,
-      "sha256": "d054044862ccb32a214f49a99dc00678f623f35bcaa38f065af305acb96b46e6"
-    },
-    {
-      "path": "doctrine/skills/slide-shell/index.html",
-      "bytes": 34867,
-      "sha256": "835e79cff82eab6013ad54925acb4ac6cfd9c9e9b0efa54fe1bc43b8867e12ea"
-    },
-    {
       "path": "doctrine/skills/stakeholder-mapping/SKILL.md",
       "bytes": 2449,
       "sha256": "285e910fd741b2ff7938b340bf35fac72fa5bd20467c7b6ed00809f380e7202a"
@@ -868,16 +883,6 @@
       "path": "doctrine/skills/token-economist/SKILL.md",
       "bytes": 1491,
       "sha256": "1d0e20c32caac72a8b2a217f7bb300c841a82b690a0a0511676813163f1de7a0"
-    },
-    {
-      "path": "doctrine/skills/trigger-indexer/SKILL.md",
-      "bytes": 443,
-      "sha256": "c1a15aaf0015b03b253f4cc92c769cc85a5b1dfdc661e73c4fd5a6d71f53bf39"
-    },
-    {
-      "path": "doctrine/skills/trigger-indexer/reference/registry-schema.md",
-      "bytes": 1298,
-      "sha256": "ce6c236e260af0145f9adbaf57ab2a72214c6398214c71f834914ac69a2acaf5"
     },
     {
       "path": "doctrine/skills/ultra-think/SKILL.md",
@@ -991,8 +996,8 @@
     },
     {
       "path": "doctrine/tiers/tier0.md",
-      "bytes": 1577,
-      "sha256": "5441eb0f43f8ce9a445dd69f9709726043e81be5e171aed72ccfe77cd94a1e1f"
+      "bytes": 1584,
+      "sha256": "03484470e0793d3d03a5b5ba8da9a72390d17ca5aa5799a7053e0447f8818ea2"
     },
     {
       "path": "doctrine/tiers/tier1-current.md",
@@ -1006,8 +1011,8 @@
     },
     {
       "path": "enforcement-rules.yaml",
-      "bytes": 10274,
-      "sha256": "05d6a235f1c2ab48519176b3337367d2e437677ed27b5f3b870da3f3e4d09822"
+      "bytes": 10264,
+      "sha256": "094249a4cfff468c93322a4fa63a1d71c77a9b222f4e2857e39d318f197af10d"
     },
     {
       "path": "enforcement/bin/check-benchmark-figures.sh",
@@ -1036,8 +1041,8 @@
     },
     {
       "path": "enforcement/bin/check-portability.sh",
-      "bytes": 9714,
-      "sha256": "df8ad9771ad9f1be7d2c98c52856fc6889fa9aa200a722ed7ef13cda231dc6e3"
+      "bytes": 9953,
+      "sha256": "cd256958eb82476ae89536431e70ede69f9d5814c3f934472d53cafd487d427e"
     },
     {
       "path": "enforcement/bin/check-registry-coherence.sh",
@@ -1046,13 +1051,13 @@
     },
     {
       "path": "enforcement/bin/check-runtime-wiring.sh",
-      "bytes": 5224,
-      "sha256": "9d2fcf71bc0fd99765ebd1ba29c00e3b6dd6725cc091b67d903745cfe8efe75c"
+      "bytes": 5824,
+      "sha256": "2d5e13784af31450c4c9f4cc7e797669aafdd9896ae0c22a4211da929e7eecbf"
     },
     {
       "path": "enforcement/bin/check-tier-discipline.sh",
-      "bytes": 1990,
-      "sha256": "54087fb71485acce8a562d2086767e3d268d72a4117450ee418504e11c8530b5"
+      "bytes": 2057,
+      "sha256": "ef6b4377a78cf06f3f6a13f8b0a1d827782852185240c733080590241e14a382"
     },
     {
       "path": "enforcement/bin/simulate-fresh-clone.sh",
@@ -1176,23 +1181,13 @@
     },
     {
       "path": "enforcement/tests/run-selftest.sh",
-      "bytes": 23039,
-      "sha256": "9a57b1feac371bb3ddcf892cfe002b1d3f4b021f5a9d66f7e8f890e027e044c5"
+      "bytes": 23001,
+      "sha256": "3725ba6323e60c933c4305eafebb915254e65c90da2cec93d3eac006f9add3a5"
     },
     {
       "path": "enforcement/tests/settings-wiring-integration.sh",
       "bytes": 3599,
       "sha256": "b6ed920ccd33ee70f836426b72ac56b982f780bb5da9279ba671833db5291f86"
-    },
-    {
-      "path": "forbidden-terms.txt",
-      "bytes": 856,
-      "sha256": "62dca11b069f0471539fafc2704b5879036a9ac2b5f751ffbc4e544fd0d3c6cb"
-    },
-    {
-      "path": "leak-denylist.txt",
-      "bytes": 1238,
-      "sha256": "72ceaded93a669e136cf092e37b735dc368a5b24a4b766e01d93baf4e73e30fc"
     },
     {
       "path": "proof/delegation-economics/README.md",
@@ -1232,7 +1227,7 @@
     {
       "path": "proof/session-start-benchmark/results.md",
       "bytes": 2821,
-      "sha256": "71e3b927a3bca2760c05dcef21908448b49f6fa322c73fcbf64bce719b54c833"
+      "sha256": "17c617ab92650791cb357e9d4673d70eeebb48a82b8194a1e570b00c19d476d0"
     },
     {
       "path": "reference-impl/README.md",
@@ -1276,8 +1271,8 @@
     },
     {
       "path": "reference-impl/scripts/verify-origin.py",
-      "bytes": 5507,
-      "sha256": "d9d39d23a1ffa487b6067f63517d2cbbb92291c0f6a51706c57260988d434282"
+      "bytes": 5483,
+      "sha256": "89d5b774dc872f3f498af77108e96a2be7561eea2e1113e0a3cddcdc1373dd75"
     },
     {
       "path": "reference-impl/skill-creator/LICENSE.txt",
@@ -1361,8 +1356,33 @@
     },
     {
       "path": "runtime/README.md",
-      "bytes": 589,
-      "sha256": "b2ad38bc900a06fe60739b57625096798aa01fe5b934d17e3397b67f0fbac761"
+      "bytes": 688,
+      "sha256": "aaf1407ed114ef7e82b0457bb832c9d6f19e606e25f3d3de4a925409e862e8f4"
+    },
+    {
+      "path": "runtime/antigravity/.agents/rules/compound-ai.md",
+      "bytes": 1108,
+      "sha256": "67db0ace72275eb04e3771b5963fdba3cb6bfbbfda1e974378e5c46be3ac1c6c"
+    },
+    {
+      "path": "runtime/antigravity/AGENTS.md",
+      "bytes": 1517,
+      "sha256": "7c547f96431189604214b3bf6f2563f9fc38f62c105b141485ad6176d3683d88"
+    },
+    {
+      "path": "runtime/antigravity/CONFORMANCE.md",
+      "bytes": 1236,
+      "sha256": "9316e6f297361b5a0dd81012dc950018cfc83f611477b14440c91fb48cf04a31"
+    },
+    {
+      "path": "runtime/antigravity/README.md",
+      "bytes": 1565,
+      "sha256": "b65b9f81431264f56e6bd5f5bf94221a775da1d69c5cbf354c5fc759683351ff"
+    },
+    {
+      "path": "runtime/antigravity/dispatch.sh",
+      "bytes": 263,
+      "sha256": "6bdecccb3f08f822d4a20a79e389f6503428b1027619b3c8cda8651abca746b9"
     },
     {
       "path": "runtime/claude-code/CONFORMANCE.md",

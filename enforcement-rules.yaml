@@ -59,7 +59,8 @@ rules:
       forbidden_references:
         from: "doctrine/tiers/tier0.md"
         to_patterns:
-          - "doctrine/skills/(parallel-lens-synthesis|consequence-simulation|cross-domain-translation|convergence-detection|detached-judgment|simulation-to-action-bridge|nod-protocol|ultra-think|pressure-test|code-audit|autoresearch|skill-creator|viz|stakeholder-mapping|loop-engineering|slide-shell|scroll-shell|mission-control|course-shell)/**"
+          - "doctrine/skills/(parallel-lens-synthesis|consequence-simulation|cross-domain-translation|convergence-detection|detached-judgment|simulation-to-action-bridge|nod-protocol|ultra-think|pressure-test|code-audit|autoresearch|skill-creator|viz|stakeholder-mapping|loop-engineering)/**"
+          - "doctrine/shells/(slide-shell|scroll-shell|mission-control|course-shell)/**"
       downgrade_to_warn: false
     action_on_violation: fail
     ci_script: enforcement/bin/check-tier-discipline.sh
@@ -75,16 +76,16 @@ rules:
       repo never enumerates the personal terms). Allowlisted credited
       identities are never treated as leaks even if a pattern matches.
     parameters:
-      denylist_file: "operating-standards/leak-denylist.txt"
+      denylist_file: ".github/ci/leak-denylist.txt"
       local_denylist_file: "operating-standards/leak-denylist.local.txt"
-      allowlist_file: "operating-standards/attribution-allowlist.txt"
+      allowlist_file: ".github/ci/attribution-allowlist.txt"
       scope:
         exclude:
           - "_reference/**"
-          - "operating-standards/leak-denylist.txt"
-          - "operating-standards/forbidden-terms.txt"
+          - ".github/ci/leak-denylist.txt"
+          - ".github/ci/forbidden-terms.txt"
           - "operating-standards/leak-denylist.local.txt"
-          - "operating-standards/attribution-allowlist.txt"
+          - ".github/ci/attribution-allowlist.txt"
           - "enforcement/tests/fixtures/leak-sample.md"
       python_outside_reference_impl: true
       script_outside_enforced_runtime_and_hooks: true

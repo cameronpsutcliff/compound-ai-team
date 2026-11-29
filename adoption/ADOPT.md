@@ -105,7 +105,7 @@ my approval.**
 ## What you should see when the agent finishes
 
 ```
-ADOPTION COMPLETE: Compound AI v3.0.1 -> [your project]
+ADOPTION COMPLETE: Compound AI v3.0.10 -> [your project]
 ═══════════════════════════════════════════════════════
 
 Discovery:

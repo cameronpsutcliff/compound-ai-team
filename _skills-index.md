@@ -8,9 +8,11 @@ machine-readable routing surface is
 `doctrine/conventions/trigger-registry.yaml`.
 
 Total skills: derived by `check-counts.sh` (do not hand-edit this number).
-Full repo after the skill-merge: 27 active SKILL.md files + 4 retired redirect
-stubs (31 SKILL.md files total). The Individual derive omits `team/`, dropping
-`team-router` to leave 26 active; the Team derive keeps all 27.
+Full repo after the skill-merge: 27 active SKILL.md files (26 in
+`doctrine/skills/` + `team/team-router/SKILL.md`) plus 4 retired redirect stubs
+archived under `doctrine/retired-skills/` (31 SKILL.md files total). HTML UI
+shells live separately under `doctrine/shells/`. The Individual derive omits
+`team/`, dropping `team-router` to leave 26 active; the Team derive keeps all 27.
 
 ---
 
@@ -139,10 +141,12 @@ Kept separate (merge proposals withdrawn under cross-critique):
   (converged plan vs sealed critique).
 - `goal-runner` and `loop-engineering` kept verbatim from v2.7.0.
 
-Count. v3.0.0 leaves four retired redirect stubs on disk: `context-loader`,
-`pattern-promoter`, `provenance-check`, `trigger-indexer`. The Individual derive
-ships 26 active skills (11 Tier 1 + 15 Tier 2); the full repo (Team superset,
-adding `team-router`) is 27 active. `check-counts.sh` derives these from the
+Count. v3.0.0 leaves four retired redirect stubs archived under
+`doctrine/retired-skills/`: `context-loader`, `pattern-promoter`,
+`provenance-check`, `trigger-indexer`. The four deliverable HTML shells live
+under `doctrine/shells/`. The Individual derive ships 26 active skills
+(11 Tier 1 + 15 Tier 2); the full repo (Team superset, adding
+`team/team-router/`) is 27 active. `check-counts.sh` derives these from the
 filesystem; do not hand-type the number.
 
 ## v2.7.0 Changes

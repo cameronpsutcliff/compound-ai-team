@@ -131,10 +131,19 @@ if [ -f "$STANDARDS_DIR/runtime/README.md" ]; then
     require_executable "cursor dispatch wrapper" "$STANDARDS_DIR/runtime/cursor/dispatch.sh"
   fi
 
+  if [ -d "$STANDARDS_DIR/runtime/antigravity" ]; then
+    require_file "antigravity README" "$STANDARDS_DIR/runtime/antigravity/README.md"
+    require_file "antigravity AGENTS.md" "$STANDARDS_DIR/runtime/antigravity/AGENTS.md"
+    require_file "antigravity rules file" "$STANDARDS_DIR/runtime/antigravity/.agents/rules/compound-ai.md"
+    require_file "antigravity conformance note" "$STANDARDS_DIR/runtime/antigravity/CONFORMANCE.md"
+    require_executable "antigravity dispatch wrapper" "$STANDARDS_DIR/runtime/antigravity/dispatch.sh"
+  fi
+
   for wrapper in \
     "$STANDARDS_DIR/runtime/generic/dispatch.sh" \
     "$STANDARDS_DIR/runtime/codex/dispatch.sh" \
-    "$STANDARDS_DIR/runtime/cursor/dispatch.sh"; do
+    "$STANDARDS_DIR/runtime/cursor/dispatch.sh" \
+    "$STANDARDS_DIR/runtime/antigravity/dispatch.sh"; do
     [ -f "$wrapper" ] || continue
     if ! grep -Eq 'dispatch|session-router|usage-guard|generic/dispatch[.]sh' "$wrapper"; then
       printf 'FAIL runtime-wiring: wrapper does not reference capability dispatch: %s\n' "${wrapper#$REPO_ROOT/}" >&2

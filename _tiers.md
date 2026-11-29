@@ -8,10 +8,9 @@ doctrine/tiers/          <- always-load context (tier0) and working context (tie
   tier1-current.md       <- current engagement context
   checklists/            <- session-start, session-closeout, era transitions
 
-doctrine/skills/         <- on-demand skills and deliverable shells
-  (tier 1 infrastructure skills)
-  (tier 2 capability skills)
-  (tier 3 shells: slide-shell, scroll-shell, mission-control, course-shell)
+doctrine/skills/         <- 26 active portable skills (tier 1 infrastructure, tier 2 capabilities)
+doctrine/shells/         <- 4 deliverable HTML shells (slide, scroll, mission-control, course)
+doctrine/retired-skills/ <- 4 retired v3.0.0 redirect stubs (kept for backward links)
 
 doctrine/contracts/      <- goal-contract, loop-spec, verifiable finish-line primitives
 doctrine/conventions/    <- trigger-registry, style, skill-author rules
